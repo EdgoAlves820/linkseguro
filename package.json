@@ -1,0 +1,24 @@
+{
+  "name": "linkseguro",
+  "version": "1.0.0",
+  "description": "Check a link before you click, pay, or hand over your data — plain-language risk signals, running locally. / Confira um link antes de clicar, pagar ou passar seus dados.",
+  "private": true,
+  "license": "MIT",
+  "author": "DevFeraBoy <devferaboy@proton.me>",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "phishing",
+    "scam-detection",
+    "link-checker",
+    "url-safety",
+    "anti-ssrf",
+    "brazil",
+    "seguranca"
+  ]
+}
